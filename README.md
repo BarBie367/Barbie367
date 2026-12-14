@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Barbara 👋
 
 Aspiring SOC / Blue Team Analyst with a one-year red team training background.
