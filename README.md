@@ -28,9 +28,5 @@ Active Directory & GPO · Linux administration · Python (log analysis) · Incid
 
 Looking for a junior SOC / security analyst role (also open to internships).
 
-## Currently
-
-Looking for a junior SOC / security analyst role (also open to internships).
-
 📍 Based in Kraków, Poland · Open to remote roles and hybrid work in Kraków, Kielce, Warsaw, Katowice and Łódź 
 🔗 [LinkedIn](https://www.linkedin.com/in/barbara-bielecka-48322622a/)
