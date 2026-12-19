@@ -16,6 +16,8 @@ because understanding how an attack works makes it easier to spot it in the logs
 - **[OWASP Juice Shop Security Assessment](https://github.com/BarBie367/owasp-juice-shop-security-assessment)**
   Web application security assessment with Burp Suite: identification, exploitation
   and documentation of common vulnerabilities.
+- **[Network SOC Lab — pfSense, Snort and Splunk](https://github.com/BarBie367/network-soc-lab-pfsense-snort-splunk)** Virtual SOC lab with pfSense firewall, Windows 10 endpoint, Snort IDS and Splunk SIEM for network monitoring, alert triage and MITRE ATT&CK mapping. In progress.
+
 
 ## Skills
 
